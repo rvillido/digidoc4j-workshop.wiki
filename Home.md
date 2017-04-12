@@ -39,6 +39,13 @@
 ## Praktikum - Vigane konteiner
 - [Vigane BDOC](https://dl.dropboxusercontent.com/u/58890226/DigiDoc4j/workshop/bdoc-tm-ocsp-revoked.bdoc)
 
+## Praktikum - allkirjastamine
+- [private-key.p12](https://dl.dropboxusercontent.com/u/58890226/DigiDoc4j/workshop/private-key.p12)
+
+## Praktikum - Veebi demo
+- [DigiDoc4j hwcrypto demo Githubis](https://github.com/rvillido/digidoc4j-hwcrypto-demo)
+- [digidoc4j-hwcrypto-demo.zip](https://github.com/rvillido/digidoc4j-hwcrypto-demo/archive/master.zip)
+
 ### Test failid
 - [Valid ASIC-E PROD container](https://dl.dropboxusercontent.com/u/58890226/DigiDoc4j/workshop/valid-prod-container.asice)
 - [Valid BDOC PROD container](https://dl.dropboxusercontent.com/u/58890226/DigiDoc4j/workshop/valid-prod-bdoc-tm.bdoc)
@@ -52,3 +59,4 @@
 - [XAdES TM Signature](https://dl.dropboxusercontent.com/u/58890226/DigiDoc4j/workshop/test-xades-tm.xml)
 - [XAdES TS Signature](https://dl.dropboxusercontent.com/u/58890226/DigiDoc4j/workshop/test-xades-ts.xml)
 - [Invalid BDOC OCSP Revoked](https://dl.dropboxusercontent.com/u/58890226/DigiDoc4j/workshop/bdoc-tm-ocsp-revoked.bdoc)
+- [Private Key P12](https://dl.dropboxusercontent.com/u/58890226/DigiDoc4j/workshop/private-key.p12)
