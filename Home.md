@@ -46,6 +46,13 @@
 - [DigiDoc4j hwcrypto demo Githubis](https://github.com/rvillido/digidoc4j-hwcrypto-demo)
 - [digidoc4j-hwcrypto-demo.zip](https://github.com/rvillido/digidoc4j-hwcrypto-demo/archive/master.zip)
 
+## Praktikum - Ühendus ID Kaardiga
+- [OpenSC koduleht](https://github.com/OpenSC/OpenSC/wiki)
+- [Download leht](https://sourceforge.net/projects/opensc/files/OpenSC/opensc-0.16.0/)
+- Windows: C:\Windows\SysWOW64\opensc-pkcs11.dll
+- Linux: /usr/lib/x86_64-linux-gnu/opensc-pkcs11.so
+- OSX: /usr/local/lib/opensc-pkcs11.so
+
 ### Test failid
 - [Valid ASIC-E PROD container](https://dl.dropboxusercontent.com/u/58890226/DigiDoc4j/workshop/valid-prod-container.asice)
 - [Valid BDOC PROD container](https://dl.dropboxusercontent.com/u/58890226/DigiDoc4j/workshop/valid-prod-bdoc-tm.bdoc)
