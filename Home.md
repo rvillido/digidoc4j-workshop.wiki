@@ -1,4 +1,5 @@
 # DigiDoc4j workshop
+- [Slaidid](D4J Koolitus 13.04.2017.pdf)
 - DigiDoc4j dokumentatsioon: [Examples of using it](https://github.com/open-eid/digidoc4j/wiki/Examples-of-using-it)
 ## Praktikum - valideerimine
 - [ASIC-E konteiner valideerimiseks](https://dl.dropboxusercontent.com/u/58890226/DigiDoc4j/workshop/valid-prod-container.asice)
