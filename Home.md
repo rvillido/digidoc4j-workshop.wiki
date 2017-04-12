@@ -1,9 +1,35 @@
 # DigiDoc4j workshop
 - DigiDoc4j dokumentatsioon: [Examples of using it](https://github.com/open-eid/digidoc4j/wiki/Examples-of-using-it)
-### Praktikum - valideerimine
+## Praktikum - valideerimine
 - [ASIC-E konteiner valideerimiseks](https://dl.dropboxusercontent.com/u/58890226/DigiDoc4j/workshop/valid-prod-container.asice)
 - [BDOC konteiner valideerimiseks](https://dl.dropboxusercontent.com/u/58890226/DigiDoc4j/workshop/valid-prod-bdoc-tm.bdoc)
+
+### Seotud projektid
+#### DSS ehk Euroopa Digital Signature Service
+- https://joinup.ec.europa.eu/asset/sd-dss/home
+- https://github.com/esig/dss
+- Fork: https://github.com/open-eid/sd-dss
+#### jDigidoc
+- https://github.com/open-eid/jdigidoc
+
+## Praktikum – Trust List (TL)
+- [EU Trust List](https://ec.europa.eu/information_society/policy/esignature/trusted-list/tl-mp.xml)
+- [Eesti Trust List](https://sr.riik.ee/tsl/estonian-tsl.xml)
+
+## Praktikum - Teegi seadistamine
+- [Configuration API](http://open-eid.github.io/digidoc4j/org/digidoc4j/Configuration.html)
+- [Läti allkiri](https://dl.dropboxusercontent.com/u/58890226/DigiDoc4j/workshop/Baltic-MoU-digital-signing-LV.bdoc)
+- [Baltic MoU digital signing_EST_LT_LV.bdoc](https://dl.dropboxusercontent.com/u/58890226/DigiDoc4j/workshop/Baltic%20MoU%20digital%20signing_EST_LT_LV.bdoc)
+
+## Praktikum - TEST režiim
+- [ASIC-E TEST konteiner](https://dl.dropboxusercontent.com/u/58890226/DigiDoc4j/workshop/valid-test-container.asice)
+- [DDOC TEST konteiner](https://dl.dropboxusercontent.com/u/58890226/DigiDoc4j/workshop/ddoc_for_testing.ddoc)
 
 ### Test failid
 - [Valid ASIC-E PROD container](https://dl.dropboxusercontent.com/u/58890226/DigiDoc4j/workshop/valid-prod-container.asice)
 - [Valid BDOC PROD container](https://dl.dropboxusercontent.com/u/58890226/DigiDoc4j/workshop/valid-prod-bdoc-tm.bdoc)
+- [Baltic-MoU-digital-signing-LV.bdoc](https://dl.dropboxusercontent.com/u/58890226/DigiDoc4j/workshop/Baltic-MoU-digital-signing-LV.bdoc)
+- [Baltic-MoU-digital-signing-LT.bdoc](https://dl.dropboxusercontent.com/u/58890226/DigiDoc4j/workshop/Baltic-MoU-digital-signing-LT.bdoc)
+- [Baltic MoU digital signing_EST_LT_LV.bdoc](https://dl.dropboxusercontent.com/u/58890226/DigiDoc4j/workshop/Baltic%20MoU%20digital%20signing_EST_LT_LV.bdoc)
+- [Valid ASIC-E TEST container](https://dl.dropboxusercontent.com/u/58890226/DigiDoc4j/workshop/valid-test-container.asice)
+- [Valid DDOC TEST container](https://dl.dropboxusercontent.com/u/58890226/DigiDoc4j/workshop/ddoc_for_testing.ddoc)
