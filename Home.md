@@ -53,6 +53,9 @@
 - Linux: /usr/lib/x86_64-linux-gnu/opensc-pkcs11.so
 - OSX: /usr/local/lib/opensc-pkcs11.so
 
+## Praktikum - Käsureatööriist
+- [digidoc4j-1.0.5-util.zip](https://github.com/open-eid/digidoc4j/releases/download/public-1.0.5/digidoc4j-1.0.5-util.zip)
+
 ### Test failid
 - [Valid ASIC-E PROD container](https://dl.dropboxusercontent.com/u/58890226/DigiDoc4j/workshop/valid-prod-container.asice)
 - [Valid BDOC PROD container](https://dl.dropboxusercontent.com/u/58890226/DigiDoc4j/workshop/valid-prod-bdoc-tm.bdoc)
