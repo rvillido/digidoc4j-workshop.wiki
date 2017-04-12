@@ -25,6 +25,11 @@
 - [ASIC-E TEST konteiner](https://dl.dropboxusercontent.com/u/58890226/DigiDoc4j/workshop/valid-test-container.asice)
 - [DDOC TEST konteiner](https://dl.dropboxusercontent.com/u/58890226/DigiDoc4j/workshop/ddoc_for_testing.ddoc)
 
+## Praktikum - Konteinerid
+- [DDOC TEST konteiner](https://dl.dropboxusercontent.com/u/58890226/DigiDoc4j/workshop/ddoc_for_testing.ddoc)
+- [BDOC TEST konteiner](https://dl.dropboxusercontent.com/u/58890226/DigiDoc4j/workshop/valid-bdoc-tm.bdoc)
+- [ASIC-E TEST konteiner](https://dl.dropboxusercontent.com/u/58890226/DigiDoc4j/workshop/valid-test-container.asice)
+
 ### Test failid
 - [Valid ASIC-E PROD container](https://dl.dropboxusercontent.com/u/58890226/DigiDoc4j/workshop/valid-prod-container.asice)
 - [Valid BDOC PROD container](https://dl.dropboxusercontent.com/u/58890226/DigiDoc4j/workshop/valid-prod-bdoc-tm.bdoc)
@@ -32,4 +37,5 @@
 - [Baltic-MoU-digital-signing-LT.bdoc](https://dl.dropboxusercontent.com/u/58890226/DigiDoc4j/workshop/Baltic-MoU-digital-signing-LT.bdoc)
 - [Baltic MoU digital signing_EST_LT_LV.bdoc](https://dl.dropboxusercontent.com/u/58890226/DigiDoc4j/workshop/Baltic%20MoU%20digital%20signing_EST_LT_LV.bdoc)
 - [Valid ASIC-E TEST container](https://dl.dropboxusercontent.com/u/58890226/DigiDoc4j/workshop/valid-test-container.asice)
+- [Valid BDOC TEST container](https://dl.dropboxusercontent.com/u/58890226/DigiDoc4j/workshop/valid-bdoc-tm.bdoc)
 - [Valid DDOC TEST container](https://dl.dropboxusercontent.com/u/58890226/DigiDoc4j/workshop/ddoc_for_testing.ddoc)
