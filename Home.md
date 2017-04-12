@@ -30,6 +30,15 @@
 - [BDOC TEST konteiner](https://dl.dropboxusercontent.com/u/58890226/DigiDoc4j/workshop/valid-bdoc-tm.bdoc)
 - [ASIC-E TEST konteiner](https://dl.dropboxusercontent.com/u/58890226/DigiDoc4j/workshop/valid-test-container.asice)
 
+## Praktikum - Allkirjatasemed
+- [XAdES BES Signature](https://dl.dropboxusercontent.com/u/58890226/DigiDoc4j/workshop/test-xades-bes-signature.xml)
+- [XAdES TM Signature](https://dl.dropboxusercontent.com/u/58890226/DigiDoc4j/workshop/test-xades-tm.xml)
+- [XAdES TS Signature](https://dl.dropboxusercontent.com/u/58890226/DigiDoc4j/workshop/test-xades-ts.xml)
+- [DDOC TEST konteiner](https://dl.dropboxusercontent.com/u/58890226/DigiDoc4j/workshop/ddoc_for_testing.ddoc)
+
+## Praktikum - Vigane konteiner
+- [Vigane BDOC](https://dl.dropboxusercontent.com/u/58890226/DigiDoc4j/workshop/bdoc-tm-ocsp-revoked.bdoc)
+
 ### Test failid
 - [Valid ASIC-E PROD container](https://dl.dropboxusercontent.com/u/58890226/DigiDoc4j/workshop/valid-prod-container.asice)
 - [Valid BDOC PROD container](https://dl.dropboxusercontent.com/u/58890226/DigiDoc4j/workshop/valid-prod-bdoc-tm.bdoc)
@@ -39,3 +48,7 @@
 - [Valid ASIC-E TEST container](https://dl.dropboxusercontent.com/u/58890226/DigiDoc4j/workshop/valid-test-container.asice)
 - [Valid BDOC TEST container](https://dl.dropboxusercontent.com/u/58890226/DigiDoc4j/workshop/valid-bdoc-tm.bdoc)
 - [Valid DDOC TEST container](https://dl.dropboxusercontent.com/u/58890226/DigiDoc4j/workshop/ddoc_for_testing.ddoc)
+- [XAdES BES Signature](https://dl.dropboxusercontent.com/u/58890226/DigiDoc4j/workshop/test-xades-bes-signature.xml)
+- [XAdES TM Signature](https://dl.dropboxusercontent.com/u/58890226/DigiDoc4j/workshop/test-xades-tm.xml)
+- [XAdES TS Signature](https://dl.dropboxusercontent.com/u/58890226/DigiDoc4j/workshop/test-xades-ts.xml)
+- [Invalid BDOC OCSP Revoked](https://dl.dropboxusercontent.com/u/58890226/DigiDoc4j/workshop/bdoc-tm-ocsp-revoked.bdoc)
