@@ -46,6 +46,7 @@
 ## Praktikum - Veebi demo
 - [DigiDoc4j hwcrypto demo Githubis](https://github.com/rvillido/digidoc4j-hwcrypto-demo)
 - [digidoc4j-hwcrypto-demo.zip](https://github.com/rvillido/digidoc4j-hwcrypto-demo/archive/master.zip)
+- [Demo OCSP certificate upload](https://demo.sk.ee/upload_cert/)
 
 ## Praktikum - Ühendus ID Kaardiga
 - [OpenSC koduleht](https://github.com/OpenSC/OpenSC/wiki)
